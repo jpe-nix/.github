@@ -10,9 +10,9 @@ nix-darwin, and NixOS.
 ## What lives here
 
 - Platform configurations:
-[`Home Manager`](https://github.com/jpe-nix/nix-home),
-[`nix-darwin`](https://github.com/jpe-nix/nix-darwin), and
-[`NixOS AI`](https://github.com/jpe-nix/nixos-ai).
+  [`Home Manager`](https://github.com/jpe-nix/nix-home),
+  [`nix-darwin`](https://github.com/jpe-nix/nix-darwin), and
+  [`NixOS AI`](https://github.com/jpe-nix/nixos-ai).
 
 - Agent tooling: [`Claude Code`](https://github.com/jpe-nix/nix-claude-code),
   [`Codex`](https://github.com/jpe-nix/nix-codex),
@@ -24,6 +24,7 @@ description and topics, so it never goes stale. (It also never takes a day
 off.)
 
 <!-- org-index:start -->
+
 ## Repositories
 
 ### nix
@@ -88,17 +89,17 @@ instead of opening an issue.
 
 ## The family 👪
 
-| Organization | What it holds |
-| --- | --- |
-| [JacobPEvans](https://github.com/JacobPEvans) | The front door: shared workflows, org defaults, docs. Commit on in. |
-| [JacobPEvans-ai](https://github.com/JacobPEvans-ai) | AI coding-agent tooling, plugins and evals. The robots' workshop. |
-| [jpe-ansible](https://github.com/jpe-ansible) | Ansible collections. Playbooks, not play-by-ear. |
-| [jpe-opentofu](https://github.com/jpe-opentofu) | OpenTofu and Terraform modules and stacks. Plan twice, apply once. |
-| [jpe-nix](https://github.com/jpe-nix) | Composable Nix flakes. Upstream defaults, your choices. |
-| [jpe-splunk](https://github.com/jpe-splunk) | Splunk apps and configuration. A well-organized dump. |
-| [jpe-cribl](https://github.com/jpe-cribl) | Cribl Stream and Edge packs. Nobody gets Cribl'd. |
-| [jpe-siem-observability](https://github.com/jpe-siem-observability) | Dashboards, alert rules and wall displays. We watch the watchers. |
-| [jpe-openbao-plugin-secrets](https://github.com/jpe-openbao-plugin-secrets) | OpenBao secrets-engine plugins. Keeping secrets is our Bao-nus. |
+| Organization                                                                | What it holds                                                       |
+| --------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| [JacobPEvans](https://github.com/JacobPEvans)                               | The front door: shared workflows, org defaults, docs. Commit on in. |
+| [JacobPEvans-ai](https://github.com/JacobPEvans-ai)                         | AI coding-agent tooling, plugins and evals. The robots' workshop.   |
+| [jpe-ansible](https://github.com/jpe-ansible)                               | Ansible collections. Playbooks, not play-by-ear.                    |
+| [jpe-opentofu](https://github.com/jpe-opentofu)                             | OpenTofu and Terraform modules and stacks. Plan twice, apply once.  |
+| [jpe-nix](https://github.com/jpe-nix)                                       | Composable Nix flakes. Upstream defaults, your choices.             |
+| [jpe-splunk](https://github.com/jpe-splunk)                                 | Splunk apps and configuration. A well-organized dump.               |
+| [jpe-cribl](https://github.com/jpe-cribl)                                   | Cribl Stream and Edge packs. Nobody gets Cribl'd.                   |
+| [jpe-siem-observability](https://github.com/jpe-siem-observability)         | Dashboards, alert rules and wall displays. We watch the watchers.   |
+| [jpe-openbao-plugin-secrets](https://github.com/jpe-openbao-plugin-secrets) | OpenBao secrets-engine plugins. Keeping secrets is our Bao-nus.     |
 
 Architecture, decisions and how the pieces connect:
 [docs.jacobpevans.com](https://docs.jacobpevans.com).
