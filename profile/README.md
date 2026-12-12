@@ -3,11 +3,9 @@
 **Upstream defaults, your choices.** Composable flakes for Home Manager,
 nix-darwin, and NixOS.
 
-<p align="center">
-  <a href="https://docs.jacobpevans.com"><img src="https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square" alt="Documentation" /></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square" alt="Apache-2.0" /></a>
-  <a href="https://www.conventionalcommits.org"><img src="https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square" alt="Conventional Commits" /></a>
-</p>
+[![Documentation](https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square)](https://docs.jacobpevans.com)
+[![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+[![Conventional Commits](https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square)](https://www.conventionalcommits.org)
 
 ## What lives here
 
@@ -30,37 +28,36 @@ off.)
 
 ### nix
 
-| Repository | Description |
-| --- | --- |
-| [nix-agent-sandbox](https://github.com/jpe-nix/nix-agent-sandbox) | Nix-built OCI runtime: provides controlled isolation for autonomous coding agents. |
-| [nix-agy](https://github.com/jpe-nix/nix-agy) | Nix module: configures Antigravity CLI with interactive and autonomous profiles. |
-| [nix-ai-open-harness](https://github.com/jpe-nix/nix-ai-open-harness) | Declarative Nix harness: configures local LLM fallbacks for open AI coding agents. |
-| [nix-codex](https://github.com/jpe-nix/nix-codex) | Nix module: configures Codex CLI with interactive and autonomous profiles. |
-| [nix-hermes](https://github.com/jpe-nix/nix-hermes) | Packages Nix-built skills and persona files for the Hermes autonomous agent. |
-| [nix-pxe-bootstrap](https://github.com/jpe-nix/nix-pxe-bootstrap) | NixOS flake: automates network boot and Proxmox setup for unattended Raspberry Pi installations. |
-| [nixos-ai](https://github.com/jpe-nix/nixos-ai) | NixOS configurations for AI workloads, including LLM inference and model serving. |
+- [nix-agent-sandbox](https://github.com/jpe-nix/nix-agent-sandbox): Nix-built OCI runtime: provides controlled isolation for autonomous coding agents.
+- [nix-agy](https://github.com/jpe-nix/nix-agy): Nix module: configures Antigravity CLI with interactive and autonomous profiles.
+- [nix-ai-open-harness](https://github.com/jpe-nix/nix-ai-open-harness): Declarative Nix harness: configures local LLM fallbacks for open AI coding agents.
+- [nix-codex](https://github.com/jpe-nix/nix-codex): Nix module: configures Codex CLI with interactive and autonomous profiles.
+- [nix-hermes](https://github.com/jpe-nix/nix-hermes): Packages Nix-built skills and persona files for the Hermes autonomous agent.
+- [nix-pxe-bootstrap](https://github.com/jpe-nix/nix-pxe-bootstrap): NixOS flake: automates network boot and Proxmox setup for unattended Raspberry Pi
+  installations.
+- [nixos-ai](https://github.com/jpe-nix/nixos-ai): NixOS configurations for AI workloads, including LLM inference and model serving.
 
 ### Other
 
-| Repository | Description |
-| --- | --- |
-| [jpe-nix-inputs-pins](https://github.com/jpe-nix/jpe-nix-inputs-pins) | Inputs-only flake: the soaked nixpkgs, home-manager and nix-darwin pins the jpe-nix estate follows |
-| [nix-ai](https://github.com/jpe-nix/nix-ai) | Your AI coding toolkit, declared in Nix — Claude, Gemini, Copilot, 15+ MCP servers, one flake |
-| [nix-claude-code](https://github.com/jpe-nix/nix-claude-code) | Declarative Claude Code in Nix — plugins, marketplaces, skills, hooks, MCP, and permissions as composable home-manager modules. Reproducible on macOS and Linux. |
-| [nix-darwin](https://github.com/jpe-nix/nix-darwin) | Flakes-based nix-darwin config for macOS — system packages, networking, security, and home-manager orchestration via Nix |
-| [nix-devenv](https://github.com/jpe-nix/nix-devenv) | Reusable dev shells in Nix — Terraform, Ansible, Kubernetes, AI/ML, and more, one nix develop away |
-| [nix-herdr](https://github.com/jpe-nix/nix-herdr) | Declarative Nix packages and modules for the Herdr terminal workspace manager and its optional components. |
-| [nix-home](https://github.com/jpe-nix/nix-home) | Cross-platform dev environment in Nix — git, zsh, VS Code, tmux, declared once, reproduced everywhere |
-| [nix-openwhispr](https://github.com/jpe-nix/nix-openwhispr) | Reproducible Nix packaging and Home Manager, NixOS and nix-darwin modules for OpenWhispr |
-| [nix-pi](https://github.com/jpe-nix/nix-pi) | Reference Nix flake template and Home Manager options for the pi coding agent |
-| [nix-sheprd](https://github.com/jpe-nix/nix-sheprd) | Declarative Nix packages and modules for Sheprd, a desktop client for Herdr terminal servers. |
+- [jpe-nix-inputs-pins](https://github.com/jpe-nix/jpe-nix-inputs-pins): Inputs-only flake: the soaked nixpkgs, home-manager and nix-darwin pins the jpe-nix
+  estate follows
+- [nix-ai](https://github.com/jpe-nix/nix-ai): Your AI coding toolkit, declared in Nix — Claude, Gemini, Copilot, 15+ MCP servers, one flake
+- [nix-claude-code](https://github.com/jpe-nix/nix-claude-code): Declarative Claude Code in Nix — plugins, marketplaces, skills, hooks, MCP, and permissions
+  as composable home-manager modules. Reproducible on macOS and Linux.
+- [nix-darwin](https://github.com/jpe-nix/nix-darwin): Flakes-based nix-darwin config for macOS — system packages, networking, security, and home-manager
+  orchestration via Nix
+- [nix-devenv](https://github.com/jpe-nix/nix-devenv): Reusable dev shells in Nix — Terraform, Ansible, Kubernetes, AI/ML, and more, one nix develop away
+- [nix-herdr](https://github.com/jpe-nix/nix-herdr): Declarative Nix packages and modules for the Herdr terminal workspace manager and its optional
+  components.
+- [nix-home](https://github.com/jpe-nix/nix-home): Cross-platform dev environment in Nix — git, zsh, VS Code, tmux, declared once, reproduced everywhere
+- [nix-openwhispr](https://github.com/jpe-nix/nix-openwhispr): Reproducible Nix packaging and Home Manager, NixOS and nix-darwin modules for OpenWhispr
+- [nix-pi](https://github.com/jpe-nix/nix-pi): Reference Nix flake template and Home Manager options for the pi coding agent
+- [nix-sheprd](https://github.com/jpe-nix/nix-sheprd): Declarative Nix packages and modules for Sheprd, a desktop client for Herdr terminal servers.
 
 ### profile
 
-| Repository | Description |
-| --- | --- |
-| [.agents](https://github.com/jpe-nix/.agents) | Reusable agent skills for projects across the Nix configuration ecosystem. |
-| [.github](https://github.com/jpe-nix/.github) | Organization profile and community defaults for reusable Nix configuration projects. |
+- [.agents](https://github.com/jpe-nix/.agents): Reusable agent skills for projects across the Nix configuration ecosystem.
+- [.github](https://github.com/jpe-nix/.github): Organization profile and community defaults for reusable Nix configuration projects.
 
 ## Archived repositories (0)
 
