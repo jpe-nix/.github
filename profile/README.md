@@ -46,37 +46,20 @@ Documentation: [docs.jacobpevans.com](https://docs.jacobpevans.com).
 - [nix-sheprd]: Declarative Nix packages and modules for Sheprd, a desktop
   client for Herdr terminal servers.
 
-[jpe-nix-inputs-pins]:
-  https://github.com/jpe-nix/jpe-nix-inputs-pins
-[nix-agent-sandbox]:
-  https://github.com/jpe-nix/nix-agent-sandbox
-[nix-agy]:
-  https://github.com/jpe-nix/nix-agy
-[nix-ai]:
-  https://github.com/jpe-nix/nix-ai
-[nix-ai-open-harness]:
-  https://github.com/jpe-nix/nix-ai-open-harness
-[nix-claude-code]:
-  https://github.com/jpe-nix/nix-claude-code
-[nix-codex]:
-  https://github.com/jpe-nix/nix-codex
-[nix-darwin]:
-  https://github.com/jpe-nix/nix-darwin
-[nix-devenv]:
-  https://github.com/jpe-nix/nix-devenv
-[nix-herdr]:
-  https://github.com/jpe-nix/nix-herdr
-[nix-hermes]:
-  https://github.com/jpe-nix/nix-hermes
-[nix-home]:
-  https://github.com/jpe-nix/nix-home
-[nix-openwhispr]:
-  https://github.com/jpe-nix/nix-openwhispr
-[nix-pi]:
-  https://github.com/jpe-nix/nix-pi
-[nix-pxe-bootstrap]:
-  https://github.com/jpe-nix/nix-pxe-bootstrap
-[nix-sheprd]:
-  https://github.com/jpe-nix/nix-sheprd
-[nixos-ai]:
-  https://github.com/jpe-nix/nixos-ai
+[jpe-nix-inputs-pins]: https://github.com/jpe-nix/jpe-nix-inputs-pins
+[nix-agent-sandbox]: https://github.com/jpe-nix/nix-agent-sandbox
+[nix-agy]: https://github.com/jpe-nix/nix-agy
+[nix-ai]: https://github.com/jpe-nix/nix-ai
+[nix-ai-open-harness]: https://github.com/jpe-nix/nix-ai-open-harness
+[nix-claude-code]: https://github.com/jpe-nix/nix-claude-code
+[nix-codex]: https://github.com/jpe-nix/nix-codex
+[nix-darwin]: https://github.com/jpe-nix/nix-darwin
+[nix-devenv]: https://github.com/jpe-nix/nix-devenv
+[nix-herdr]: https://github.com/jpe-nix/nix-herdr
+[nix-hermes]: https://github.com/jpe-nix/nix-hermes
+[nix-home]: https://github.com/jpe-nix/nix-home
+[nix-openwhispr]: https://github.com/jpe-nix/nix-openwhispr
+[nix-pi]: https://github.com/jpe-nix/nix-pi
+[nix-pxe-bootstrap]: https://github.com/jpe-nix/nix-pxe-bootstrap
+[nix-sheprd]: https://github.com/jpe-nix/nix-sheprd
+[nixos-ai]: https://github.com/jpe-nix/nixos-ai
