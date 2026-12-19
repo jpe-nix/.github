@@ -5,6 +5,8 @@ macOS, and NixOS.
 
 Documentation: [docs.jacobpevans.com](https://docs.jacobpevans.com).
 
+<!-- org-index:start -->
+
 ## Repositories
 
 ### nix
@@ -63,3 +65,5 @@ Documentation: [docs.jacobpevans.com](https://docs.jacobpevans.com).
 [nix-pxe-bootstrap]: https://github.com/jpe-nix/nix-pxe-bootstrap
 [nix-sheprd]: https://github.com/jpe-nix/nix-sheprd
 [nixos-ai]: https://github.com/jpe-nix/nixos-ai
+
+<!-- org-index:end -->
