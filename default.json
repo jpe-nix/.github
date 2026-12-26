@@ -1,0 +1,46 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": [
+    "Opt-in Renovate preset for Nix repositories.",
+    "Renovate updates first-party flake inputs individually. The weekly Nix lock refresh requires a manual merge."
+  ],
+  "extends": ["github>JacobPEvans/.github"],
+  "gomod": {
+    "enabled": true
+  },
+  "nix": {
+    "enabled": true
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "updateNotScheduled": false,
+    "groupName": "Nix lock file maintenance"
+  },
+  "packageRules": [
+    {
+      "description": "Raise the Go minimum-version directive in a dedicated, review-required PR; Renovate does not bump this directive by default. minimumReleaseAge is null because the review requirement, not a release-age hold, is the guardrail for these directives.",
+      "matchManagers": ["gomod"],
+      "matchDepNames": ["go"],
+      "matchDepTypes": ["golang"],
+      "rangeStrategy": "bump",
+      "groupName": "Go toolchain",
+      "minimumReleaseAge": null,
+      "automerge": false
+    },
+    {
+      "description": "Keep exact Go toolchain directive updates with the Go toolchain PR. minimumReleaseAge is null because the review requirement, not a release-age hold, is the guardrail for these directives.",
+      "matchManagers": ["gomod"],
+      "matchDepNames": ["go"],
+      "matchDepTypes": ["toolchain"],
+      "groupName": "Go toolchain",
+      "minimumReleaseAge": null,
+      "automerge": false
+    },
+    {
+      "description": "Require a manual merge for the Nix lock refresh because it cannot enforce per-input release age.",
+      "matchManagers": ["nix"],
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "automerge": false
+    }
+  ]
+}
