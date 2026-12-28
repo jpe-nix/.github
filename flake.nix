@@ -22,6 +22,8 @@
       perSystem =
         { pkgs, config, ... }:
         {
+          # The organization index writes this file.
+          treefmt.settings.global.excludes = [ "profile/README.md" ];
           devShells.default = pkgs.mkShell {
             inputsFrom = [ config.pre-commit.devShell ];
           };
